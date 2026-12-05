@@ -1,8 +1,8 @@
-# 🏥 US Hospital Quality & Readmission Analysis — SQL + Excel
+# 🏥 US Hospital Quality & Readmission Analysis — SQL · Excel · Power BI · Tableau
 
 Analysis of **5,317 US hospitals** and **67,872 readmission / unplanned-visit records (2018–2021)** from **CMS Hospital Compare**, the US government's official hospital quality data. The project answers questions a **hospital network, insurer or health-policy team** would ask: *Where are the best hospitals? Do star ratings reflect real outcomes? Which hospitals need intervention on readmissions?*
 
-**Tools:** MySQL 8 (CTEs, window functions `RANK` / `DENSE_RANK` / `ROW_NUMBER` / `NTILE`, conditional aggregation, `GROUP_CONCAT`) · Excel (Power Query, pivot tables, interactive dashboards with slicers)
+**Tools:** MySQL 8 (CTEs, window functions `RANK` / `DENSE_RANK` / `ROW_NUMBER` / `NTILE`, conditional aggregation, `GROUP_CONCAT`) · Excel (Power Query, pivot tables, slicers) · Power BI (DAX, data modelling) · Tableau (calculated fields, parameters)
 
 ---
 
@@ -61,12 +61,21 @@ Analysis of **5,317 US hospitals** and **67,872 readmission / unplanned-visit re
 
 ---
 
-## 📊 Excel dashboards
+## 📊 Dashboards
 
-The [`excel/`](excel) workbook contains the cleaned data, a calendar table, KPI pivot tables and two interactive dashboards (filter by state, city, hospital type and ownership):
+The same data was visualised in three BI tools, each with interactive filters for state, city, hospital type and ownership.
 
-- **Overall Hospital Star Rating Dashboard** — hospital counts, types, ownership, ratings and years in service
-- **Unplanned Hospital Visits Dashboard** — performance vs national rate, patients visited vs returned, average scores by location
+### Power BI
+![Power BI dashboard](dashboards/powerbi_dashboard.png)
+
+### Tableau
+![Tableau dashboard](dashboards/tableau_dashboard.png)
+
+### Excel
+![Excel dashboard](dashboards/excel_dashboard.png)
+
+📥 [Excel workbook](excel/Healthcare_Analytics_Dashboard.xlsx) — cleaned data, calendar table, KPI pivot tables and two interactive dashboards (Hospital Star Rating · Unplanned Hospital Visits)
+📑 [Project presentation](presentation/Hospital_Data_Analysis_Presentation.pptx) — problem statement, data transformation steps, dashboards and recommendations
 
 ---
 
@@ -135,8 +144,11 @@ All queries are in the [`sql/`](sql) folder.
 ├── data/
 │   ├── hospital_general_information.csv   # 5,317 hospitals (cleaned)
 │   └── unplanned_hospital_visits.csv      # 67,872 measure records (cleaned)
+├── dashboards/                           # Power BI, Tableau & Excel screenshots
 ├── excel/
 │   └── Healthcare_Analytics_Dashboard.xlsx
+├── presentation/
+│   └── Hospital_Data_Analysis_Presentation.pptx
 ├── sql/
 │   ├── 01_schema_and_load.sql      # tables, CSV load, data-quality checks
 │   ├── 02_hospital_overview.sql    # KPI 1.1–1.7
