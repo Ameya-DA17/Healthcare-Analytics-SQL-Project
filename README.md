@@ -61,7 +61,13 @@ Analysis of **5,317 US hospitals** and **67,872 readmission / unplanned-visit re
 
 ---
 
-## 📊 Excel dashboard
+## 📊 Excel dashboards
+
+### Overall Hospital Star Rating Dashboard
+![Hospital star rating dashboard](dashboards/excel_dashboard_star_rating.png)
+
+### Unplanned Hospital Visits Dashboard
+![Unplanned hospital visits dashboard](dashboards/excel_dashboard_unplanned_visits.png)
 
 📥 [Excel workbook](excel/Healthcare_Analytics_Dashboard.xlsx) — cleaned data, calendar table, KPI pivot tables and two interactive dashboards (Hospital Star Rating · Unplanned Hospital Visits)
 📑 [Project presentation](presentation/Hospital_Data_Analysis_Presentation.pptx) — problem statement, data transformation steps, dashboards and recommendations
@@ -133,6 +139,7 @@ All queries are in the [`sql/`](sql) folder.
 ├── data/
 │   ├── hospital_general_information.csv   # 5,317 hospitals (cleaned)
 │   └── unplanned_hospital_visits.csv      # 67,872 measure records (cleaned)
+├── dashboards/                           # dashboard screenshots
 ├── excel/
 │   └── Healthcare_Analytics_Dashboard.xlsx
 ├── presentation/
